@@ -8,7 +8,9 @@ A. RecyclerView staff
 
 3. divider - todo
 
-4. 
+4. scroll to position - todo
+
+5. embedded recycler view - smooth scroll via set using identical pool
 
 B. Constraint layout
 
